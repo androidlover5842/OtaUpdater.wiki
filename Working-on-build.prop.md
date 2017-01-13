@@ -58,12 +58,12 @@ if ro.otaupdate.enable_toast=false then it will not show any toast like service 
 
 By AOSP
 
-PRODUCT_PROPERTY_OVERRIDES += ro.otaupdate.enable_toast=true
+`PRODUCT_PROPERTY_OVERRIDES += ro.otaupdate.enable_toast=true`
 
 
 By editing Build.prop
 
-ro.otaupdate.enable_toast=true
+`ro.otaupdate.enable_toast=true`
 
 set it to false if you release rom 
 
