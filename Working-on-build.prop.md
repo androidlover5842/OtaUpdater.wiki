@@ -1,4 +1,4 @@
-# Ota Updater Usage 
+# Ota Build.prop Usage 
 
 Here you will find how to use this app
 
