@@ -147,5 +147,5 @@ and this is wrong
 ```
 
 
-`    "prerelease": "false" ` did you noticed `,` is missing and it will crash app
+`    "prerelease": "false" ` did you noticed `","` is missing and it will crash app
 
