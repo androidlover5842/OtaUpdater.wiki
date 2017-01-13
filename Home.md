@@ -4,6 +4,6 @@ This wiki contains additional development information and links to projects and 
 
 ## Quick Links
 * [[Working-Around-Updater.xml]].
-*[[Working-on-json]].
+* [[Working-on-json]].
 * [[Working-on-build.prop]].
 
